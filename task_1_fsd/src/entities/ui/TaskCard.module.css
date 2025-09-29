@@ -1,0 +1,25 @@
+.card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.title {
+  flex: 1;
+  font-size: 14px;
+}
+
+.status {
+  font-weight: 600;
+}
+
+.done {
+  color: #16a34a;
+}
+
+.todo {
+  color: #ef4444;
+}
